@@ -148,7 +148,7 @@ const PrivacyPolicy = () => {
       <div className="relative z-10 container mx-auto px-6 py-10 sm:py-14">
         <div className="mx-auto max-w-4xl">
           <a
-            href="/"
+            href={language === "en" ? "/en/" : "/"}
             className="mb-10 inline-flex h-11 items-center gap-2 rounded-full border border-white/10 bg-white/[0.045] px-5 text-sm font-semibold leading-none text-slate-200 backdrop-blur-xl transition-colors hover:border-amber-200/40 hover:text-amber-100"
           >
             <ArrowLeft aria-hidden="true" className="h-4 w-4 shrink-0 translate-y-px" strokeWidth={1.8} />

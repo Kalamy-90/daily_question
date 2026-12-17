@@ -1,14 +1,17 @@
 {
-	"name": "web-app",
+	"name": "daily-question",
 	"type": "module",
 	"version": "0.0.0",
 	"private": true,
 	"scripts": {
 		"dev": "vite",
-		"build": "vite build",
+		"build": "vite build && vite build --target node20 --ssr scripts/prerender.jsx --outDir .ssr && node .ssr/prerender.js",
+		"test": "node scripts/check.mjs",
 		"preview": "vite preview"
 	},
 	"dependencies": {
+		"@fontsource-variable/playfair-display": "^5.3.1",
+		"@fontsource-variable/plus-jakarta-sans": "^5.3.1",
 		"@radix-ui/react-accordion": "^1.1.2",
 		"@radix-ui/react-alert-dialog": "^1.0.5",
 		"@radix-ui/react-avatar": "^1.0.3",
